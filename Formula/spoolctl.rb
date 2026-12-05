@@ -5,21 +5,21 @@
 class Spoolctl < Formula
   desc "Add filament orders (Amazon, Bambu Lab store) to Spoolman"
   homepage "https://github.com/rgstephens/spoolman-ctl"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.1.0/spoolctl_0.1.0_darwin_amd64.tar.gz"
-      sha256 "3decaf99e841804f43051caf723a03cbb66a605a7d1f393b79632d313a6c42fa"
+      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.2.0/spoolctl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "8a8b2111eaac823ee6bb9585ee1d00c4aca88f65800b6ea05d8109bd80f217f9"
 
       define_method(:install) do
         bin.install "spoolctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.1.0/spoolctl_0.1.0_darwin_arm64.tar.gz"
-      sha256 "5cd2ed88a4328c41bfbcfd4b4c3adc2af560d975a2f0c82ed22e720207f2b773"
+      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.2.0/spoolctl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b0480332fb99af8092ccb1e4d9915faffddff40f0214cd50053ec4631b7a027b"
 
       define_method(:install) do
         bin.install "spoolctl"
@@ -29,15 +29,15 @@ class Spoolctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.1.0/spoolctl_0.1.0_linux_amd64.tar.gz"
-      sha256 "e8fa2072112d9b74e5c7c0fa4901de37c2a4ee6fc133a831d46b81b001adbc09"
+      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.2.0/spoolctl_0.2.0_linux_amd64.tar.gz"
+      sha256 "53c28f05f3e7e5a28f7ca69342289dab0d1dbda66a67ca8c9612e181e0621247"
       define_method(:install) do
         bin.install "spoolctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.1.0/spoolctl_0.1.0_linux_arm64.tar.gz"
-      sha256 "fd8b06fd28a88d4837651c101c1dbcde39ad2d8317dac54525192591c0473cdf"
+      url "https://github.com/rgstephens/spoolman-ctl/releases/download/v0.2.0/spoolctl_0.2.0_linux_arm64.tar.gz"
+      sha256 "687eb189cb1d16c567f7d3665fa027971a591c30aa062f620f24be6662e9b583"
       define_method(:install) do
         bin.install "spoolctl"
       end
